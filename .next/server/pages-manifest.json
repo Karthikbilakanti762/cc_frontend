@@ -1,0 +1,8 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/new-prediction": "pages/new-prediction.js",
+  "/history": "pages/history.js",
+  "/dashboard": "pages/dashboard.js"
+}
